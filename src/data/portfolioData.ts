@@ -177,6 +177,35 @@ export const TOOL_CATEGORIES: ToolCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: 'taranga-frontend',
+    title: 'Taranga Dance School — Live React Web App',
+    tagline: 'Production React web application deployed live on Netlify',
+    category: 'Full-Stack',
+    featured: true,
+    repoUrl: 'https://github.com/Prahlad-24-h/React-frontend',
+    liveUrl: 'https://tarangadance.netlify.app/',
+    problem:
+      'Local cultural & dance academies need a fast, responsive digital presence to showcase programs and connect with students.',
+    solution:
+      'Built and deployed a responsive React frontend application hosted live on Netlify with optimized production builds.',
+    highlights: [
+      'Developed modular React component architecture with clean responsive layout',
+      'Built and shipped production bundle directly to Netlify CDN',
+      'Verified live deployment accessible at tarangadance.netlify.app',
+    ],
+    metrics: [
+      { label: 'Hosting', value: 'Netlify' },
+      { label: 'Framework', value: 'React' },
+      { label: 'Status', value: 'Live Prod' },
+    ],
+    stack: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Netlify'],
+    architectureFlow: [
+      { step: '01', component: 'React Components', detail: 'Modular UI sections & responsive styling' },
+      { step: '02', component: 'Production Build', detail: 'Bundled static assets for fast loading' },
+      { step: '03', component: 'Netlify Edge CDN', detail: 'Live production hosting with HTTPS' },
+    ],
+  },
+  {
     id: 'cloud-storage-ai',
     title: 'Cloud Storage with AI Optimization',
     tagline: 'AI-driven storage tiering on AWS S3 & Kubernetes with Prometheus/Grafana observability',
@@ -372,34 +401,6 @@ export const PROJECTS: ProjectItem[] = [
       { step: '01', component: 'HCL Manifests', detail: 'Declarative infrastructure state definition' },
       { step: '02', component: 'Plan & Validate', detail: 'Audits resource diff before provisioning' },
       { step: '03', component: 'Apply & Secure', detail: 'Provisions resources with least-privilege IAM policies' },
-    ],
-  },
-  {
-    id: 'taranga-frontend',
-    title: 'Taranga Dance School — Live React Web App',
-    tagline: 'Production React web application deployed live on Netlify',
-    category: 'Full-Stack',
-    repoUrl: 'https://github.com/Prahlad-24-h/React-frontend',
-    liveUrl: 'https://tarangadance.netlify.app/',
-    problem:
-      'Local cultural & dance academies need a fast, responsive digital presence to showcase programs and connect with students.',
-    solution:
-      'Built and deployed a responsive React frontend application hosted live on Netlify with optimized production builds.',
-    highlights: [
-      'Developed modular React component architecture with clean responsive layout',
-      'Built and shipped production bundle directly to Netlify CDN',
-      'Verified live deployment accessible at tarangadance.netlify.app',
-    ],
-    metrics: [
-      { label: 'Hosting', value: 'Netlify' },
-      { label: 'Framework', value: 'React' },
-      { label: 'Status', value: 'Live Prod' },
-    ],
-    stack: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Netlify'],
-    architectureFlow: [
-      { step: '01', component: 'React Components', detail: 'Modular UI sections & responsive styling' },
-      { step: '02', component: 'Production Build', detail: 'Bundled static assets for fast loading' },
-      { step: '03', component: 'Netlify Edge CDN', detail: 'Live production hosting with HTTPS' },
     ],
   },
 ];
