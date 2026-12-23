@@ -1,5 +1,7 @@
 # H Prahlad Reddy — Cloud, DevOps & Software Engineering Portfolio
 
+**Live Portfolio:** [prahladreddy-portfolio.vercel.app](https://prahladreddy-portfolio.vercel.app/)
+
 Interactive portfolio website built with **React**, **TypeScript**, **Tailwind CSS v4**, **Framer Motion**, and **Lucide Icons**, showcasing cloud infrastructure, DevOps automation, Kubernetes microservices, AI systems, certifications, and GitHub repositories.
 
 ## Highlights
